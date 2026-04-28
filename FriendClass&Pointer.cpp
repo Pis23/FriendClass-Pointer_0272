@@ -11,5 +11,9 @@ class orang
     public:
         void setNama(string pnama);
         friend class siswa;
+};
 
+class siswa
+{
+    
 }
