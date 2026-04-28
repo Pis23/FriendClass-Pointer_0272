@@ -2,4 +2,5 @@
 #include <string>
 using namespace std;
 
-class Node
+class siswa;
+
