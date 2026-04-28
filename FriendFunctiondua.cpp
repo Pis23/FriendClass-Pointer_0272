@@ -14,7 +14,7 @@ class pelajar
         int nilai;
     
     public:
-        pelajar() (nilai = 100; )
+        pelajar() { nilai = 100; }
         friend void manusia::shownilaiPelajar(pelajar &x);
 };
 
