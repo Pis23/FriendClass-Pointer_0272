@@ -17,3 +17,15 @@ class pelajar
         pelajar() (nilai = 100; )
         friend void manusia::shownilaiPelajar(pelajar &x);
 };
+
+void manusia::shownilaiPelajar(pelajar &x)
+{
+    cout << x.nilai;
+}
+int main()
+{
+    manusia budi;
+    pelajar pbudi;
+    budi.shownilaiPelajar(pbudi);
+    return 0;
+}
